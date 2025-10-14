@@ -1,0 +1,89 @@
+
+body{
+    background-color: #000;
+
+}
+
+.todo-list{
+    margin-left: auto;
+    margin-right: auto;
+    width: 500px;
+    height: auto;
+    background-color: white;
+    border-radius: 30px;
+    padding-bottom: 15px;
+}
+
+
+/* #list{
+    padding-top: 35px;
+    margin-left: 30px;
+} */
+
+.todo{
+    height: 100px;
+    width: 500px;
+    /* background: rgb(244, 167, 180); */
+    border-radius: 30px 30px 0 0;
+     display: flex;
+     align-items: center;
+     justify-content: space-evenly;
+     margin-top: 65px;
+     padding-top: 29px;     
+    
+}
+
+.todo input{
+    height: 30px;
+    width: 200px;
+    border-radius: 20px;
+    padding-left: 10px;
+    height: 40px;
+    width: 234px;
+    border: none;
+    background-color: rgb(244, 218, 218);
+    
+}
+#searchBtn{
+    height: 40px;
+    width: 58px;
+    border-radius: 17px;
+    border: none;
+    margin-left: -94px;
+    background-color: rgb(239, 97, 45);
+    color: white;
+}
+
+.add-input{
+    height: 100px;
+    /* background-color: rgb(43, 255, 0); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -23px;
+    
+}
+
+.add-input input{
+    width: 380px;
+    height: 40px;
+    border-radius: 20px;
+    border: 2px solid black;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    background-color: rgb(244, 218, 218);
+}
+
+.add-input button{
+    width: 75px;
+    height:42px;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin-left: -50px;
+    border: none;
+    outline: none;
+    color: black;
+    background-color: rgb(239, 97, 45);
+    color: white;
+}
